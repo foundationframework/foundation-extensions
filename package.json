@@ -1,6 +1,6 @@
 {
   "name": "@ottili/foundation-extensions",
-  "version": "3.0.0-alpha.1",
+  "version": "3.0.0-alpha.2",
   "description": "Ottili Foundation extension host — transactional contribution registration, the sandboxed iframe bridge and the lifecycle a surface may offer (workstream Q)",
   "license": "Apache-2.0",
   "type": "module",
@@ -43,7 +43,7 @@
     "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\""
   },
   "dependencies": {
-    "@ottili/contracts-core": "3.0.0-alpha.1"
+    "@ottili/contracts-core": "3.0.0-alpha.2"
   },
   "devDependencies": {
     "typescript": "5.7.2",
