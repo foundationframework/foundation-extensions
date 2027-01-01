@@ -1,0 +1,64 @@
+{
+  "name": "@ottili/foundation-extensions",
+  "version": "3.0.0-alpha.1",
+  "description": "Ottili Foundation extension host — transactional contribution registration, the sandboxed iframe bridge and the lifecycle a surface may offer (workstream Q)",
+  "license": "Apache-2.0",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    "./host": {
+      "types": "./dist/host.d.ts",
+      "import": "./dist/host.js"
+    },
+    "./lifecycle": {
+      "types": "./dist/lifecycle.d.ts",
+      "import": "./dist/lifecycle.js"
+    },
+    "./registry": {
+      "types": "./dist/registry.d.ts",
+      "import": "./dist/registry.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "ottili": {
+    "layer": "foundation",
+    "runtime": [
+      "B",
+      "N",
+      "S",
+      "T"
+    ],
+    "runtime_proven_by_d0_consumers": [
+      "N",
+      "S"
+    ],
+    "version_group": "3.0.0-alpha.1",
+    "stage": "Q"
+  },
+  "scripts": {
+    "build": "node ../../tooling/workspace/build-package.mjs",
+    "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\""
+  },
+  "dependencies": {
+    "@ottili/contracts-core": "3.0.0-alpha.1"
+  },
+  "devDependencies": {
+    "typescript": "5.7.2",
+    "react": "catalog:",
+    "react-dom": "catalog:"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "react": "^18.3.0 || ^19.0.0",
+    "react-dom": "^18.3.0 || ^19.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/foundationframework/foundation-extensions.git"
+  }
+}
